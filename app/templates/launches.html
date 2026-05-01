@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="panel">
+  <div class="flex flex-wrap gap-2 items-end">
+    <div><label>关键词</label><input id="keyword" class="input" placeholder="如 autonomous driving 或 自动驾驶"></div>
+    <div>
+      <label>主题</label>
+      <select id="category" class="input">
+        <option value="">全部</option>
+        <option>电池技术</option>
+        <option>汽车电机技术</option>
+        <option>自动驾驶技术</option>
+        <option>座舱技术</option>
+        <option>芯片技术</option>
+        <option>底盘运动技术</option>
+        <option>AI+汽车应用</option>
+      </select>
+    </div>
+    <div><label>来源</label><select id="source" class="input"><option value="">全部</option></select></div>
+    <button id="searchBtn" class="btn">搜索</button>
+    <a href="/api/articles/export/csv" class="btn-secondary">导出CSV</a>
+    <button id="collectBtn" class="btn-secondary">手动采集</button>
+  </div>
+  <div class="text-sm mt-2" id="collectMsg"></div>
+</section>
+
+<section class="panel mt-4">
+  <div class="overflow-auto"><table class="w-full text-sm" id="articleTable"></table></div>
+  <div class="mt-3 text-sm" id="pager"></div>
+</section>
+<script src="/static/js/launches.js"></script>
+{% endblock %}

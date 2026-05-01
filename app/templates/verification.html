@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="panel">
+  <h3 class="panel-title">采集范围（MVP）</h3>
+  <ul class="text-sm leading-7 list-disc pl-5">
+    <li>arXiv（预印本）</li>
+    <li>Crossref（期刊元数据聚合）</li>
+    <li>OpenAlex（学术索引）</li>
+    <li><a class="text-green-700 underline" href="https://pubmed.ncbi.nlm.nih.gov/" target="_blank">PubMed（医学与交叉科研文献）</a></li>
+  </ul>
+</section>
+
+<section class="panel mt-4">
+  <h3 class="panel-title">主题覆盖</h3>
+  <ul class="text-sm leading-7 list-disc pl-5">
+    <li>电池技术</li>
+    <li>汽车电机技术</li>
+    <li>自动驾驶技术</li>
+    <li>座舱技术</li>
+    <li>芯片技术</li>
+    <li>底盘运动技术</li>
+    <li>AI+汽车应用</li>
+  </ul>
+</section>
+
+<section class="panel mt-4">
+  <h3 class="panel-title">系统状态</h3>
+  <button id="refreshStatus" class="btn">刷新状态</button>
+  <pre id="statusText" class="whitespace-pre-wrap text-sm mt-3"></pre>
+</section>
+<script src="/static/js/verification.js"></script>
+{% endblock %}

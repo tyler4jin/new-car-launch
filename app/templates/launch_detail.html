@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="panel" id="articleInfo"></section>
+
+<section class="panel mt-4">
+  <h3 class="panel-title">文章总结</h3>
+  <p id="summaryCn" class="text-sm leading-7"></p>
+</section>
+
+<section class="panel mt-4">
+  <h3 class="panel-title">工程启发</h3>
+  <p id="takeaway" class="text-sm leading-7"></p>
+</section>
+
+<section class="panel mt-4">
+  <h3 class="panel-title">完整中文摘要翻译</h3>
+  <article id="abstractCnFull" class="prose-like text-sm whitespace-pre-wrap"></article>
+</section>
+
+<section class="panel mt-4">
+  <h3 class="panel-title">原始摘要</h3>
+  <article id="abstractText" class="prose-like text-sm whitespace-pre-wrap"></article>
+</section>
+
+<script>window.ARTICLE_ID="{{ article_id }}";</script>
+<script src="/static/js/launch_detail.js"></script>
+{% endblock %}

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AutoTech Frontier Daily</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/css/app.css" />
+</head>
+<body class="bg-neutral-50 text-neutral-900">
+  <header class="topbar">
+    <div class="max-w-7xl mx-auto px-4 py-4 flex flex-wrap gap-3 items-center justify-between">
+      <div>
+        <h1 class="text-2xl font-extrabold">AutoTech Frontier Daily</h1>
+        <p class="text-sm text-neutral-600 mt-1">每日 10 篇汽车技术前沿论文与文章简报</p>
+      </div>
+      <nav class="flex flex-wrap gap-2 text-sm">
+        <a class="nav-link" href="/">概览</a>
+        <a class="nav-link" href="/articles">论文库</a>
+        <a class="nav-link" href="/digests">每日简报</a>
+        <a class="nav-link" href="/sources">来源范围</a>
+      </nav>
+    </div>
+  </header>
+  <main class="max-w-7xl mx-auto px-4 py-6">
+    {% block content %}{% endblock %}
+  </main>
+</body>
+</html>

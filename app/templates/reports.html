@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="panel">
+  <div class="flex gap-2 items-end flex-wrap">
+    <div><label>日期</label><input id="digestDate" class="input" placeholder="YYYY-MM-DD（可选）"></div>
+    <div><label>条数</label><input id="targetCount" class="input" value="10"></div>
+    <button id="generateBtn" class="btn">生成日报</button>
+  </div>
+</section>
+
+<section class="panel mt-4">
+  <h3 class="panel-title">日报列表</h3>
+  <div class="overflow-auto"><table class="w-full text-sm" id="reportTable"></table></div>
+</section>
+
+<section class="panel mt-4">
+  <h3 class="panel-title">日报内容</h3>
+  <pre id="reportContent" class="whitespace-pre-wrap text-sm"></pre>
+</section>
+<script src="/static/js/reports.js"></script>
+{% endblock %}
