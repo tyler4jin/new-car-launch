@@ -1,6 +1,7 @@
 .venv/
 venv/
 ENV/
+.local_packages/
 .env
 .env.*
 
